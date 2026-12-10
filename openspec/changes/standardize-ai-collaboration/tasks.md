@@ -22,4 +22,13 @@
 ## 4. 接入 GitHub Actions
 
 - [x] 4.1 创建 Windows 工作流，在分支推送及拉取请求创建、重新打开或源分支提交更新时触发。按 README 配置 Qt 和 CMake，启用测试并构建 Release，通过带 `--no-tests=error` 的 CTest 命令执行 `editor-checks`。
-- [ ] 4.2 核对首次分支推送、创建拉取请求及更新其源分支提交后的 Actions 运行记录，确认各事件触发工作流、Release 构建成功、CTest 实际执行 `editor-checks`，并记录运行链接和测试结果。
+- [x] 4.2 核对首次分支推送、创建拉取请求及更新其源分支提交后的 Actions 运行记录，确认各事件触发工作流、Release 构建成功、CTest 实际执行 `editor-checks`，并记录运行链接和测试结果。
+
+### GitHub Actions 验收记录
+
+| 触发事件 | 提交 | Release 构建 | CTest | Actions 运行 |
+| --- | --- | --- | --- | --- |
+| 首次分支推送 | `2f43847` | 通过 | `editor-checks` 通过 1/1 | [48513878149](https://github.com/KyleYe/notepad-ai-2/actions/runs/48513878149) |
+| 创建草稿 PR #1 | `2f43847` | 通过 | `editor-checks` 通过 1/1 | [48513906080](https://github.com/KyleYe/notepad-ai-2/actions/runs/48513906080) |
+| 更新 PR #1 的源分支 | `7f96fb2` | 通过 | `editor-checks` 通过 1/1 | [48513972827](https://github.com/KyleYe/notepad-ai-2/actions/runs/48513972827) |
+| 更新 PR 源分支时一并触发的分支推送 | `7f96fb2` | 通过 | `editor-checks` 通过 1/1 | [48513962236](https://github.com/KyleYe/notepad-ai-2/actions/runs/48513962236) |
