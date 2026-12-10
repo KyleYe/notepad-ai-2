@@ -16,5 +16,5 @@
 ## 3. 建立 Git 基线并验收
 
 - [x] 3.1 添加 .gitignore 并核对跟踪范围，用 git check-ignore 验证本地 Qt 和构建产物被忽略，再检查源码、测试、文档和规格可正常暂存。
-- [ ] 3.2 核对 git diff --cached 和暂存文件清单，创建可克隆的基线提交，用 git ls-tree -r --name-only HEAD 检查必要文件齐全。
-- [ ] 3.3 将该提交克隆到独立目录，仅按 README 配置、构建、启动应用并运行 CTest，确认至少执行一个测试且全部通过，记录命令和结果，最后确认 git status --short 输出为空。
+- [x] 3.2 核对 git diff --cached 和暂存文件清单，创建可克隆的基线提交，用 git ls-tree -r --name-only HEAD 检查必要文件齐全。
+- [x] 3.3 将该提交克隆到独立目录，仅按 README 配置、构建、启动应用并运行 CTest，确认至少执行一个测试且全部通过，记录命令和结果，最后确认 git status --short 输出为空。
