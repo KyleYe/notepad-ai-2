@@ -33,6 +33,20 @@
 - **WHEN** 开发者在新的克隆目录按 README 构建应用并运行测试
 - **THEN** 测试入口发现并执行至少一个实际测试，报告通过或失败，构建和测试完成后 Git 工作区干净
 
+### Requirement: 在 GitHub 自动构建和测试
+
+仓库 SHALL 在提交推送到 GitHub 分支，或拉取请求创建、重新打开、源分支提交更新时，通过 GitHub Actions 在 Windows 上构建项目并运行 CTest。
+
+#### Scenario: 推送提交或更新拉取请求后执行检查
+
+- **WHEN** 开发者向 GitHub 分支推送提交，或创建、重新打开拉取请求，或更新其源分支提交
+- **THEN** GitHub Actions 自动配置并构建 Release 版本，执行 `editor-checks`，并在对应运行记录中报告结果
+
+#### Scenario: 构建或测试未通过
+
+- **WHEN** 工作流配置或构建失败、CTest 未发现测试，或任一测试失败
+- **THEN** GitHub Actions 将该次检查标记为失败
+
 ### Requirement: 按统一规则交付提交
 
 协作指南 SHALL 约定每次提交聚焦一个目的，使用“类型: 摘要”标题，并要求核对暂存差异及在交付说明中记录验证命令和实际结果。
