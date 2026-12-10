@@ -1,0 +1,12 @@
+/.build/
+/build/
+/build-*/
+/out/
+/Qt/
+/CMakeUserPresets.json
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+/.vs/
